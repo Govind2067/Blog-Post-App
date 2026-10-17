@@ -16,9 +16,13 @@
     <div id="main">
             <% for(post of postData) {%>
         <div class="card">
-                <div class="container">
+            <div class="container">
+                <div class="data">
                     <h3 class="user">@<%=post.username%></h3>
+                <p id="meta">posted</p>
                 <h4 class="content"><%=post.content%></h4>
+                </div>
+                
                 <a  href="http://localhost:3000/posts/<%=post.id%>" >See in Detail</a>
                 <a  href="http://localhost:3000/posts/<%=post.id%>/edit" >edit</a>
                 <form action="/posts/<%=post.id%>/?_method=DELETE" method="post">
