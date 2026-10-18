@@ -21,7 +21,7 @@ let data = [
     {
         id:uuidv4(),
         username:"Govind",
-        content:"I am practicing"
+        content:"I am practicing "
     },
     {
         id: uuidv4(),
